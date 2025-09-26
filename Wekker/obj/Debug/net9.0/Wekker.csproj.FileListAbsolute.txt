@@ -1,0 +1,14 @@
+C:\Users\Yaya2\source\repos\Wekker\bin\Debug\net9.0\Wekker.exe
+C:\Users\Yaya2\source\repos\Wekker\bin\Debug\net9.0\Wekker.deps.json
+C:\Users\Yaya2\source\repos\Wekker\bin\Debug\net9.0\Wekker.runtimeconfig.json
+C:\Users\Yaya2\source\repos\Wekker\bin\Debug\net9.0\Wekker.dll
+C:\Users\Yaya2\source\repos\Wekker\bin\Debug\net9.0\Wekker.pdb
+C:\Users\Yaya2\source\repos\Wekker\obj\Debug\net9.0\Wekker.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Yaya2\source\repos\Wekker\obj\Debug\net9.0\Wekker.AssemblyInfoInputs.cache
+C:\Users\Yaya2\source\repos\Wekker\obj\Debug\net9.0\Wekker.AssemblyInfo.cs
+C:\Users\Yaya2\source\repos\Wekker\obj\Debug\net9.0\Wekker.csproj.CoreCompileInputs.cache
+C:\Users\Yaya2\source\repos\Wekker\obj\Debug\net9.0\Wekker.dll
+C:\Users\Yaya2\source\repos\Wekker\obj\Debug\net9.0\refint\Wekker.dll
+C:\Users\Yaya2\source\repos\Wekker\obj\Debug\net9.0\Wekker.pdb
+C:\Users\Yaya2\source\repos\Wekker\obj\Debug\net9.0\Wekker.genruntimeconfig.cache
+C:\Users\Yaya2\source\repos\Wekker\obj\Debug\net9.0\ref\Wekker.dll
